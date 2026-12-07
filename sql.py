@@ -440,8 +440,8 @@ class MainWindow(QMainWindow):
         self.setWindowTitle("Управление магазином")
         self.resize(900, 700)
         
-        # Темная тема (опционально)
-        # self.setStyleSheet("background-color: #1e1e1e; color: white;")
+        
+        
 
         self.db = DBManager()
         self.tabs = QTabWidget()
